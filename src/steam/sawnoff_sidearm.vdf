@@ -1,0 +1,11 @@
+"workshopitem"
+{
+	"appid"		"2427410"
+	"publishedfileid"		"3864862764"
+	"contentfolder"		"@ROOT@/build/workshop"
+	"previewfile"		"@ROOT@/build/steam/preview.jpg"
+	"visibility"		"2"
+	"title"		"Sawn-off Sidearm"
+	"description"		"@DESCRIPTION@"
+	"changenote"		"@CHANGENOTE@"
+}

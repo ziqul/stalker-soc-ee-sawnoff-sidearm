@@ -1,0 +1,30 @@
+Carry the sawed-off shotgun in the pistol slot, next to a rifle. While it is there, you can't carry a pistol in that slot.
+
+[b]Unofficial mod, not affiliated with or endorsed by GSC Game World. For S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition only.[/b] It does not work with the original 2007 game.
+
+[h2]Before you install or remove it[/h2]
+In every save you want to keep playing:
+[olist]
+[*]Move the sawed-off shotgun (and the hunter's shotgun, if you have it) to your backpack.
+[*]Save, and quit the game.
+[*]Subscribe or unsubscribe, then load that save.
+[/olist]
+This is a precaution. In the original game's source code, a save with both the shotgun and a pistol equipped could lose one of them and crash later. The same could happen with a rifle when you remove the mod. This has not been tested in the Enhanced Edition. Keep a backup of your saves, and if a weapon is missing after the change, go back to a save from before it.
+
+[h2]What it changes[/h2]
+[list]
+[*]One value: the sawed-off shotgun's slot, from rifle to pistol. Damage, weight, price and ammo stay the same.
+[*]The hunter's quest shotgun and the arena shotguns are based on the same weapon, so they move to the pistol slot too.
+[*]Characters who carry both a pistol and a sawed-off will probably leave only one of them when they die.
+[/list]
+
+[h2]Conflicts[/h2]
+Replaces one vanilla file: [b]config/weapons/w_bm16.ltx[/b]
+Any other mod that replaces this file conflicts with it, for example weapon overhauls and rebalances. Only one of them will work.
+Don't also install this mod by hand.
+
+[h2]Tested with[/h2]
+Game version 1.3.3 (Steam build 24067120).
+
+[h2]Problems?[/h2]
+Report them on the [url=https://github.com/ziqul/stalker-soc-ee-sawnoff-sidearm/issues]issues page[/url].
